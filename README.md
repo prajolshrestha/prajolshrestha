@@ -35,7 +35,7 @@
 
 * 💡 My research connects Artificial Intelligence (ML/DL/RL), Robotics, 2D/3D Computer Vision, Signal Processing, NLP, and Cognitive Neuroscience, with a primary focus on sensing, perception, cognition, planning, and control.
 
-* 💻 Currently working on Learning-based Model Predictive Control.
+* 💻 Currently working on Learning-based Model Predictive Control & World Model.
 
 
 
