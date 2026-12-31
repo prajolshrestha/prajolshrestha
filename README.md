@@ -31,11 +31,7 @@
 
 * 📖 Master's degree in [Information & Communication Technology (specialization: Media Processing Systems)](https://www.iuk.studium.fau.de/studierende/studienablauf-master/) @ [Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)](https://www.iuk.studium.fau.eu/). 
 
-* 📖 Python 🐍| C++ | PyTorch | ROS2 | CUDA (basics)
-
-* 💡 My research connects Artificial Intelligence (ML/DL/RL), Robotics, 2D/3D Computer Vision, Signal Processing, NLP, and Cognitive Neuroscience, with a primary focus on autonomous systems (perception, cognition, and control).
-
-* 💻 Currently working on World Action Models.
+* 💡 My research connects Artificial Intelligence (ML/DL/RL), Robotics, 2D/3D Computer Vision, Signal Processing, NLP, and Cognitive Neuroscience, with a primary focus on Intelligent Autonomous Systems (perception, cognition, and control).
 
 
 
