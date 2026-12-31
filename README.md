@@ -33,9 +33,9 @@
 
 * 📖 Python 🐍| C++ | PyTorch | ROS2 | CUDA (basics)
 
-* 💡 My research connects Artificial Intelligence (ML/DL/RL), Robotics, 2D/3D Computer Vision, Signal Processing, NLP, and Cognitive Neuroscience, with a primary focus on sensing, perception, cognition, planning, and control.
+* 💡 My research connects Artificial Intelligence (ML/DL/RL), Robotics, 2D/3D Computer Vision, Signal Processing, NLP, and Cognitive Neuroscience, with a primary focus on autonomous systems (perception, cognition, and control).
 
-* 💻 Currently working on Learning-based Model Predictive Control & World Model.
+* 💻 Currently working on World Action Models.
 
 
 
